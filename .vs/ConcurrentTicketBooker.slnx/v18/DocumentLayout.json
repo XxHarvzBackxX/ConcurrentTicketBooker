@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF8FE9F-465D-4FA2-C99D-BD14F805710F}|ConcurrentTicketBooker.Tests\\ConcurrentTicketBooker.Tests.csproj|c:\\users\\wellsh\\source\\repos\\concurrentticketbooker\\concurrentticketbooker.tests\\safeticketbookertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FF8FE9F-465D-4FA2-C99D-BD14F805710F}|ConcurrentTicketBooker.Tests\\ConcurrentTicketBooker.Tests.csproj|solutionrelative:concurrentticketbooker.tests\\safeticketbookertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|c:\\users\\wellsh\\source\\repos\\concurrentticketbooker\\concurrentticketbooker\\safetickerbooker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|solutionrelative:concurrentticketbooker\\safetickerbooker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|c:\\users\\wellsh\\source\\repos\\concurrentticketbooker\\concurrentticketbooker\\delayingexternalapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|solutionrelative:concurrentticketbooker\\delayingexternalapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF8FE9F-465D-4FA2-C99D-BD14F805710F}|ConcurrentTicketBooker.Tests\\ConcurrentTicketBooker.Tests.csproj|c:\\users\\wellsh\\source\\repos\\concurrentticketbooker\\concurrentticketbooker.tests\\unsafeticketbookertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FF8FE9F-465D-4FA2-C99D-BD14F805710F}|ConcurrentTicketBooker.Tests\\ConcurrentTicketBooker.Tests.csproj|solutionrelative:concurrentticketbooker.tests\\unsafeticketbookertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|c:\\users\\wellsh\\source\\repos\\concurrentticketbooker\\concurrentticketbooker\\bookingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|solutionrelative:concurrentticketbooker\\bookingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|c:\\users\\wellsh\\source\\repos\\concurrentticketbooker\\concurrentticketbooker\\ticketinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|solutionrelative:concurrentticketbooker\\ticketinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|c:\\users\\wellsh\\source\\repos\\concurrentticketbooker\\concurrentticketbooker\\unsafeticketbooker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|solutionrelative:concurrentticketbooker\\unsafeticketbooker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|c:\\users\\wellsh\\source\\repos\\concurrentticketbooker\\concurrentticketbooker\\bookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|solutionrelative:concurrentticketbooker\\bookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|c:\\users\\wellsh\\source\\repos\\concurrentticketbooker\\concurrentticketbooker\\iexternalapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|solutionrelative:concurrentticketbooker\\iexternalapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF8FE9F-465D-4FA2-C99D-BD14F805710F}|ConcurrentTicketBooker.Tests\\ConcurrentTicketBooker.Tests.csproj|c:\\users\\wellsh\\source\\repos\\concurrentticketbooker\\concurrentticketbooker.tests\\testconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FF8FE9F-465D-4FA2-C99D-BD14F805710F}|ConcurrentTicketBooker.Tests\\ConcurrentTicketBooker.Tests.csproj|solutionrelative:concurrentticketbooker.tests\\testconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|c:\\users\\wellsh\\source\\repos\\concurrentticketbooker\\concurrentticketbooker\\iticketbooker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12930603-5FFB-EE84-FC4E-4B31AB422B75}|ConcurrentTicketBooker\\ConcurrentTicketBooker.Core.csproj|solutionrelative:concurrentticketbooker\\iticketbooker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SafeTicketBookerTests.cs",
+              "DocumentMoniker": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker.Tests\\SafeTicketBookerTests.cs",
+              "RelativeDocumentMoniker": "ConcurrentTicketBooker.Tests\\SafeTicketBookerTests.cs",
+              "ToolTip": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker.Tests\\SafeTicketBookerTests.cs",
+              "RelativeToolTip": "ConcurrentTicketBooker.Tests\\SafeTicketBookerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T14:40:51.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SafeTickerBooker.cs",
+              "DocumentMoniker": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\SafeTickerBooker.cs",
+              "RelativeDocumentMoniker": "ConcurrentTicketBooker\\SafeTickerBooker.cs",
+              "ToolTip": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\SafeTickerBooker.cs",
+              "RelativeToolTip": "ConcurrentTicketBooker\\SafeTickerBooker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T14:39:35.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DelayingExternalApi.cs",
+              "DocumentMoniker": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\DelayingExternalApi.cs",
+              "RelativeDocumentMoniker": "ConcurrentTicketBooker\\DelayingExternalApi.cs",
+              "ToolTip": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\DelayingExternalApi.cs",
+              "RelativeToolTip": "ConcurrentTicketBooker\\DelayingExternalApi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T09:37:01.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IExternalApi.cs",
+              "DocumentMoniker": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\IExternalApi.cs",
+              "RelativeDocumentMoniker": "ConcurrentTicketBooker\\IExternalApi.cs",
+              "ToolTip": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\IExternalApi.cs",
+              "RelativeToolTip": "ConcurrentTicketBooker\\IExternalApi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T09:36:30.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UnsafeTicketBooker.cs",
+              "DocumentMoniker": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\UnsafeTicketBooker.cs",
+              "RelativeDocumentMoniker": "ConcurrentTicketBooker\\UnsafeTicketBooker.cs",
+              "ToolTip": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\UnsafeTicketBooker.cs",
+              "RelativeToolTip": "ConcurrentTicketBooker\\UnsafeTicketBooker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T09:35:26.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TicketInventory.cs",
+              "DocumentMoniker": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\TicketInventory.cs",
+              "RelativeDocumentMoniker": "ConcurrentTicketBooker\\TicketInventory.cs",
+              "ToolTip": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\TicketInventory.cs",
+              "RelativeToolTip": "ConcurrentTicketBooker\\TicketInventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T09:24:00.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingResult.cs",
+              "DocumentMoniker": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\BookingResult.cs",
+              "RelativeDocumentMoniker": "ConcurrentTicketBooker\\BookingResult.cs",
+              "ToolTip": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\BookingResult.cs",
+              "RelativeToolTip": "ConcurrentTicketBooker\\BookingResult.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwDAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T09:02:51.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnsafeTicketBookerTests.cs",
+              "DocumentMoniker": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker.Tests\\UnsafeTicketBookerTests.cs",
+              "RelativeDocumentMoniker": "ConcurrentTicketBooker.Tests\\UnsafeTicketBookerTests.cs",
+              "ToolTip": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker.Tests\\UnsafeTicketBookerTests.cs",
+              "RelativeToolTip": "ConcurrentTicketBooker.Tests\\UnsafeTicketBookerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T08:52:38.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TestConstants.cs",
+              "DocumentMoniker": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker.Tests\\TestConstants.cs",
+              "RelativeDocumentMoniker": "ConcurrentTicketBooker.Tests\\TestConstants.cs",
+              "ToolTip": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker.Tests\\TestConstants.cs",
+              "RelativeToolTip": "ConcurrentTicketBooker.Tests\\TestConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T10:06:45.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITicketBooker.cs",
+              "DocumentMoniker": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\ITicketBooker.cs",
+              "RelativeDocumentMoniker": "ConcurrentTicketBooker\\ITicketBooker.cs",
+              "ToolTip": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\ITicketBooker.cs",
+              "RelativeToolTip": "ConcurrentTicketBooker\\ITicketBooker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T09:33:15.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookingRequest.cs",
+              "DocumentMoniker": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\BookingRequest.cs",
+              "RelativeDocumentMoniker": "ConcurrentTicketBooker\\BookingRequest.cs",
+              "ToolTip": "C:\\Users\\wellsh\\source\\repos\\ConcurrentTicketBooker\\ConcurrentTicketBooker\\BookingRequest.cs",
+              "RelativeToolTip": "ConcurrentTicketBooker\\BookingRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T08:50:37.438Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

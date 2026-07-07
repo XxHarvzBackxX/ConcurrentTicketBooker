@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConcurrentTicketBooker.Tests/ConcurrentTicketBooker.Tests.csproj" />
+  <Project Path="ConcurrentTicketBooker/ConcurrentTicketBooker.Core.csproj" />
+</Solution>

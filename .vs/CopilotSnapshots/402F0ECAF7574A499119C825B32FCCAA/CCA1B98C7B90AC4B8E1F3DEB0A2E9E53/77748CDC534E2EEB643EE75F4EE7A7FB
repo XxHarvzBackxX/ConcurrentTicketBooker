@@ -1,0 +1,25 @@
+﻿namespace ConcurrentTicketBooker.Core;
+
+public sealed class TicketInventory
+{
+	public uint StartingTicketCount { get; init; }
+	public uint TicketsSold { get; set; }
+	public uint RemainingTickets => StartingTicketCount - TicketsSold;
+
+	public void BookTickets(uint quantity)
+	{
+		if (!CanBookTickets(quantity))
+			return;
+
+		TicketsSold += quantity;
+	}
+
+	public bool CanBookTickets(uint quantity) => RemainingTickets >= quantity;
+
+	public bool IsSoldOut => RemainingTickets <= 0;
+
+	public TicketInventory(uint startingTicketCount)
+	{
+		StartingTicketCount = startingTicketCount;
+	}
+}

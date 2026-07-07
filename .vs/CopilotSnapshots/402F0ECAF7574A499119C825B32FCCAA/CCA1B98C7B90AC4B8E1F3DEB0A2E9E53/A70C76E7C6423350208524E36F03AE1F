@@ -1,0 +1,58 @@
+﻿using ConcurrentTicketBooker.Core;
+using BookingStatus = ConcurrentTicketBooker.Core.BookingResult.Status;
+
+namespace ConcurrentTicketBooker.Tests;
+
+[TestFixture]
+public class UnsafeTicketBookerTests
+{
+    public ITicketBooker _ticketBooker = null!;
+
+    [SetUp]
+    public void Teardown()
+    {
+        _ticketBooker = null!;
+    }
+
+    [TestCase(10u, 1, 9u, BookingStatus.Confirmed, null)]
+    [TestCase(0u, 1, 0u, BookingStatus.SoldOut, null)]
+    [TestCase(2u, 3, 2u, BookingStatus.NotEnoughTickets, null)]
+    [TestCase(3u, 3, 3u, BookingStatus.Unresolved, typeof(ArgumentException), null)]
+    [TestCase(3u, 3, 3u, BookingStatus.Unresolved, typeof(ArgumentException), "")]
+    [TestCase(3u, 3, 3u, BookingStatus.Unresolved, typeof(ArgumentException), " ")]
+    [TestCase(3u, 0, 3u, BookingStatus.Unresolved, typeof(ArgumentException))]
+    [TestCase(3u, -3, 3u, BookingStatus.Unresolved, typeof(ArgumentException))]
+    public async Task Given_TotalTickets_When_1UserBooksAnAmountOfTickets_Then_BookingGivesExpectedResult(
+        uint startingTicketCount, 
+        int purchasedTicketCount, 
+        uint expectedRemainingTicketCount,
+        BookingStatus expectedBookingStatus,
+        Type? expectedThrow,
+        string? userId = TestConstants.UserIdDefault)
+    {
+        // Arrange
+        TicketInventory ticketInventory = new TicketInventory(startingTicketCount);
+        IExternalApi externalApi = new DelayingExternalApi();
+        _ticketBooker = new UnsafeTicketBooker(ticketInventory, externalApi);
+
+        if (userId is TestConstants.UserIdDefault)
+            userId = TestConstants.GetNewUserId();
+
+        BookingRequest bookingRequest = new BookingRequest(userId!, purchasedTicketCount);
+
+        // Act / Assert
+        BookingResult result = null!;
+
+        await Assert.ThatAsync(async () => { result = await _ticketBooker.ProcessBookingRequest(bookingRequest); }, 
+            (expectedThrow is null) ? Throws.Nothing : Throws.TypeOf(expectedThrow));
+
+        if (expectedThrow is not null)
+            return;
+
+        Assert.That(result.IsSuccessful, Is.True);
+        Assert.That(result.TicketQuantity, Is.EqualTo(purchasedTicketCount));
+
+        Assert.That(ticketInventory.TicketsSold, Is.EqualTo(purchasedTicketCount));
+        Assert.That(ticketInventory.RemainingTickets, Is.EqualTo(expectedRemainingTicketCount));
+    }
+}
